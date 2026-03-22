@@ -451,7 +451,7 @@ if uploaded_file is not None:
                         "Patient ID":    str(p_id),
                         "Confidence":    f"{round(prob     * 100, 2)}%",
                         "Survival Rate": f"{round(surv_val * 100, 2)}%",
-                        "Triage":        "🔴 URGENT" if preds[i] == 1 else "🟢 ROUTINE"
+                        "Medical Checkup":        "🔴 URGENT" if preds[i] == 1 else "🟢 ROUTINE"
                     })
 
                 st.dataframe(pd.DataFrame(results), use_container_width=True)
